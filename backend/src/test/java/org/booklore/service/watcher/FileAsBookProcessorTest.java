@@ -1,4 +1,4 @@
-package org.booklore.service.library;
+package org.booklore.service.watcher;
 
 import org.booklore.model.dto.settings.LibraryFile;
 import org.booklore.model.entity.LibraryEntity;

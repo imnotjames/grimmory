@@ -1,9 +1,7 @@
-package org.booklore.service.monitoring;
+package org.booklore.service.watcher;
 
 import org.booklore.model.dto.Library;
 import org.booklore.model.dto.LibraryPath;
-import org.booklore.model.enums.BookFileExtension;
-import org.booklore.service.watcher.LibraryFileEventProcessor;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;

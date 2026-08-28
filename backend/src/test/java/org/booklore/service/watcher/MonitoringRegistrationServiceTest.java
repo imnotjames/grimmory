@@ -1,4 +1,4 @@
-package org.booklore.service.monitoring;
+package org.booklore.service.watcher;
 
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;

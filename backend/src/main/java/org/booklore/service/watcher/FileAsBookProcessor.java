@@ -1,4 +1,4 @@
-package org.booklore.service.library;
+package org.booklore.service.watcher;
 
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
