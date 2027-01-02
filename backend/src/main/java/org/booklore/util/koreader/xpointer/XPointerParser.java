@@ -49,6 +49,13 @@ public class XPointerParser {
         // See the Crengine implementation of this in CPP, used for reference.
         // https://github.com/koreader/crengine/blob/a459d926862ca92ce4701d2c1ecfb7244d2a2a68/crengine/src/lvtinydom.cpp#L10011
 
+        xpointer = xpointer.trim();
+
+        if (xpointer.isEmpty()) {
+            // Empty strings are not valid xpointers.
+            throw new XPointerParseException();
+        }
+
         if (xpointer.startsWith("#")) {
             // If the xpointer starts with a "#" we count the entire string as a single
             // href anchor, ignoring any text offsets.

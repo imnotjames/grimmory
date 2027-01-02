@@ -155,6 +155,7 @@ public class XPointerParserTest {
 
     static Stream<Arguments> invalidXPointers() {
         return Stream.of(
+                argumentSet("Empty", ""),
                 argumentSet("Nothing between step indicator and index indicator", "/["),
                 argumentSet("Just a step indicator", "/"),
                 argumentSet("Doubled up step indicator", "//"),
