@@ -20,11 +20,21 @@ public class XPointerParser {
 
         int radix = 10;
 
+        boolean isNumeric = (
+                !value.isBlank() && (
+                        Character.isDigit(value.charAt(0))
+                        || value.charAt(0) == '-'
+                        || value.charAt(0) == '+'
+                )
+        );
+
+        if (!isNumeric) {
+            throw new XPointerParseException();
+        }
+
         if (value.startsWith("0x")) {
             radix = 16;
             value = value.substring(2);
-        } else if (!Character.isDigit(value.charAt(0)) && value.charAt(0) != '-' && value.charAt(0) != '+') {
-            throw new XPointerParseException();
         }
 
         try {
